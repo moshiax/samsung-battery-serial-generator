@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Samsung Battery Serial Generator</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="qrcode.js" defer></script>
+	<script src="app.js" defer></script>
+</head>
+<body>
+	<main>
+		<h1>Samsung Battery Serial Generator</h1>
+		<div class="box"><code id="serial" aria-live="polite" title="Copy serial"></code></div>
+		<div class="box qr-box" title="Copy serial"><canvas id="qrcode"></canvas></div>
+		<button id="generate" type="button">Generate</button>
+		<button id="copy" type="button">Copy</button>
+	</main>
+	<section id="readme" class="readme" hidden></section>
+</body>
+</html>

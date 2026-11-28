@@ -1,0 +1,55 @@
+body {
+	margin: 24px;
+	background: #c0c0c0;
+	color: #000;
+	font: 16px "Times New Roman", serif;
+}
+
+main {
+	width: min(680px, calc(100% - 32px));
+	margin: 24px auto;
+	padding: 16px;
+	border: 3px ridge #fff;
+	background: #eee;
+}
+
+.readme {
+	width: min(680px, calc(100% - 32px));
+	margin: 24px auto;
+	padding: 16px;
+	border: 3px ridge #fff;
+	background: #eee;
+}
+
+h1 { color: navy; text-align: center; }
+a { color: #00e; }
+
+.box {
+	margin: 16px 0;
+	padding: 14px;
+	border: 2px inset #fff;
+	background: #fff;
+}
+
+#serial {
+	overflow-wrap: anywhere;
+	color: #080;
+	font: bold 20px "Courier New", monospace;
+	cursor: pointer;
+}
+
+.qr-box { background: #eee; text-align: center; cursor: pointer; }
+#qrcode { display: inline-block; max-width: 100%; height: auto; image-rendering: pixelated; cursor: pointer; }
+
+button {
+	padding: 6px 14px;
+	border: 2px outset #fff;
+	background: #ddd;
+	color: #000;
+	font: bold 16px "Times New Roman", serif;
+	cursor: pointer;
+}
+
+button:active { border-style: inset; }
+.warning { color: #900; font-weight: bold; }
+.small { font-size: 14px; }
